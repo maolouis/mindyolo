@@ -1,0 +1,58 @@
+data:
+  dataset_name: Fish
+  train_set: /home/maoluois/mindspore/mindyolo/Fish/Fish/train.txt
+  val_set: /home/maoluois/mindspore/mindyolo/Fish/Fish/val.txt  
+  test_set: /home/maoluois/mindspore/mindyolo/Fish/Fish/test.txt
+  nc: 36
+  names:
+    - Aurelia aurita
+    - Belone belone
+    - Chelidonichthys lucerna
+    - Chelon auratus
+    - Chelon labrosus
+    - Conger conger
+    - Ctenolabrus rupestris
+    - Cyclopterus lumpus
+    - Dicentrarchus labrax
+    - Entelurus aequoreus
+    - Eutrigla gurnardus
+    - Hippocampus guttulatus
+    - Labrus bergylta
+    - Labrus mixtus
+    - Lophius_piscatorius
+    - Merlangius merlangus
+    - Mullus barbatus
+    - Mullus surmuletus
+    - Mustelus asterias
+    - Parablennius gattorugine
+    - Platichthys flesus
+    - Pleuronectes platessa
+    - Pollachius pollachius
+    - Pomatoschistus pictus
+    - Raja clavata
+    - Raja undulata
+    - Scomber scombrus
+    - Scophthalmus maximus
+    - Scyliorhinus canicula
+    - Solea solea
+    - Spondyliosoma cantharus
+    - Squalus acanthias
+    - Squatina squatina
+    - Symphodus melops
+    - Trisopterus luscus
+    - Zeugopterus punctatus
+  # train_transforms: []
+  # test_transforms: []
+
+# Albumentations 应该放在 augment 部分
+# augment:
+#   albumentations:
+#     size: 640  # 必需字段
+#     scale: [0.8, 1.0]
+#     ratio: [0.8, 1.2]
+#     hflip: 0.5
+#     vflip: 0.0
+#     brightness: 0.2
+#     contrast: 0.2
+#     saturation: 0.2
+#     hue: 0.0
